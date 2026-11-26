@@ -1,28 +1,44 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>meu site </title>
     <style>
-        body{
+        body {
             background-color: rgba(216, 13, 13, 0.863);
         }
     </style>
 </head>
+
 <body>
     <h1>hello world</h1>
     <h2>
         Eu <strong>te amo mãe</strong>
     </h2>
     <img src="download (4).jpg" alt="te amo mãe" width="200px">
-    <button id="bnt"> Clique aqui...</button>
+    <button id="btn"> Clique aqui...</button>
     <script>
         const btn = document.querySelector("#btn")
-        function exibirmensagem(){
+        function exibirmensagem() {
             alert("Eu te amo!!")
         }
         btn.addEventListener("click", exibirmensagem)
     </script>
+    <input type="text" placeholder="digite seu nome.." id="nome">
+    <button id="botao"> enviar</button>
+    <p id="mensagem"></p>
+    <script>
+        const campoNome = document.querySelector("#nome")
+        const botao = document.querySelector("#botao")
+        const mensagem = document.querySelector("#mensagem")
+        function cumprimentar() {
+            const nome = campoNome.value
+            mensagem.textContent = `ola!, $(nome)!`
+            botao.addEventListener("click", cumprimentar)
+        }
+    </script>
 </body>
+
 </html>
